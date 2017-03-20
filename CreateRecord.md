@@ -2,8 +2,9 @@
 
 Create a record in a specific table using provided information  as an asynchronous operation.
 
-### Namespace: AirtableApiClient
-### Assembly: AirtableApiClient.dll
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
 
 ## Syntax
 ```
