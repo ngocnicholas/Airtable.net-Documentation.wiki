@@ -1,6 +1,6 @@
 # AirtableBase.Updateecord Method(string, Fields, bool)
 
-UPdate a record in a specific table using provided information.
+Update a record in a specific table using provided information.
 
 ## Syntax
 ```
