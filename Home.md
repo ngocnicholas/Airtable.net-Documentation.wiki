@@ -6,7 +6,11 @@ AirtableAPIClient is the C# interface of [Airtable] API Client.
 
 Implements all the capabilities of [Airtable] API client.
 
-Syntax
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApi.dll
+
+## Syntax
 public class AirtableBase : IDisposable
 
 The AirtableBase type exposes the following members.
@@ -28,6 +32,18 @@ The AirtableBase type exposes the following members.
 | [DeleteRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/DeleteRecord) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
 | [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
 
-
 [Airtable]: http://www.airtable.com
+
+# AirtableUnrecognizedException class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApi.dll
+
+## Syntax
+```
+public class AirtableUnrecognizedException : AirtableApiException
+
+```
+
 
