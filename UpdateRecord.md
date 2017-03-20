@@ -29,6 +29,7 @@ Update a record in a specific table using provided information as an asynchronou
     
 ### typeCast
     Type: bool
+    Enable/Disable automatic data conversion. Default to 'true'.
 
 ### Return Value
 The task object representing the asynchronous operation.
