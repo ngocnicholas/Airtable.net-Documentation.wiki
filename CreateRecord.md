@@ -25,5 +25,5 @@ Create a record in a specific table using provided information  as an asynchrono
 The task object representing the asynchronous operation.
 
 ## Remarks
-This operation will not block. The returned task object ...
+This operation will not block. The returned task object will complete once the entire response including content is read.
 
