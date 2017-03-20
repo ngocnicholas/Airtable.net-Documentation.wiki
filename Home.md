@@ -21,7 +21,7 @@ The AirtableBase type exposes the following members.
 | Name | Description |
 | --- | --- |
 | [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ListRecords) | Get a list pf records in a specific table. |
-| RetrieveRecord(string, string) | retrieve a record with a specific id from a specific table. |
+| [RetrieveRecord(string, string)] (https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/RetrieveRecord) | retrieve a record with a specific id from a specific table. |
 | CreateRecord(string, Fields, bool) | Create a record in a specific table |
 | UpdateRecord(string, Fields, string, typeCast) | Update a record with a specific ID in a specific table |
 | ReplaceRecord(string, Fields, string, typeCast) | Replace a record with a specific ID in a specific table |
