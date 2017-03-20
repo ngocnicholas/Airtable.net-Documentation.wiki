@@ -2,6 +2,10 @@
 
 Retrieve a record with a specific ID from a specific table as an asynchronous operation.
 
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
 ## Syntax
 ```
         public async Task<AirtableRetrieveRecordResponse> RetrieveRecord(
