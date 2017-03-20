@@ -17,8 +17,6 @@ The AirtableBase type exposes the following members.
 | --- | --- |
 | AirtableBase(string, baseId) | initializes a new instance of AirtableBase with a specific API key and a specific Base ID |
 
-## Properties
-
 ## Methods
 | Name | Description |
 | --- | --- |
