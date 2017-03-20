@@ -2,6 +2,9 @@
 
 Delete a record with a specific ID in a specific table as an asynchronous operation.
 
+### Namespace: AirtableApiClient
+### Assembly: AirtableApiClient.dll
+
 ## Syntax
 ```
         public async Task<AirtableDeleteRecordResponse> DeleteRecord(
