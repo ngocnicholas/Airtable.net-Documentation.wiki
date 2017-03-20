@@ -46,4 +46,15 @@ public class AirtableUnrecognizedException : AirtableApiException
 
 ```
 
+# AirtableUnrecognizedException class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApi.dll
+
+## Syntax
+```
+public AirtableBadRequestException() : base(HttpStatusCode.BadRequest, "Bad Request", "The request encoding is invalid; the request can't be parsed as a valid JSON.")
+
+```
 
