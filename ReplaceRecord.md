@@ -1,3 +1,5 @@
+# AirtableBase.ReplaceRecord Method(string, Fields, string, bool)
+
 Replace a record with a specific ID in a specific table using provided information.
 
 ## Syntax
