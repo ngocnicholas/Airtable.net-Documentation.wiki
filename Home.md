@@ -8,7 +8,7 @@ Implements all the capabilities of [Airtable] API client.
 
 **Namespace:** AirtableApiClient
 
-**Assembly:** AirtableApi.dll
+**Assembly:** AirtableApiClient.dll
 
 ## Syntax
 public class AirtableBase : IDisposable
@@ -34,11 +34,11 @@ The AirtableBase type exposes the following members.
 
 [Airtable]: http://www.airtable.com
 
-# AirtableUnrecognizedException class
+# AirtableUnrecognizedException Class
 
 **Namespace:** AirtableApiClient
 
-**Assembly:** AirtableApi.dll
+**Assembly:** AirtableApiClient.dll
 
 ## Syntax
 ```
@@ -46,7 +46,7 @@ public class AirtableUnrecognizedException : AirtableApiException
 
 ```
 
-# AirtableUnrecognizedException class
+# AirtableBadRequestException Class
 
 **Namespace:** AirtableApiClient
 
