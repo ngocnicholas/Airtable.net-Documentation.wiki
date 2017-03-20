@@ -18,23 +18,26 @@ Get a list of records in a specific table. Start the listing at a specific offse
 ## Parameters
 ### tableName
     Type: string   
-    Specifies the name of the table
+    Name of the table of which the records to be retrieved from
 
 ### offset
     Type: string
     offset into the table where the record listing starts
 
 ### fields
+    Type: Fields
 
 ### filterByFormula
+    Type: string
 
 ### maxRecords
+    Type: int
 
 ### pageSize
+    Type int
 
 ### sort
+    Type: Sort
 
 ### view
-
-    
-
+    Type: string
