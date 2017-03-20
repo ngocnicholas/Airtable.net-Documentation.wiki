@@ -1,4 +1,4 @@
-# AirtableBase.Updateecord Method(string, Fields, bool)
+# AirtableBase.UpdateRecord Method(string, Fields, string, bool)
 
 Update a record in a specific table using provided information.
 
