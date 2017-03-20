@@ -2,8 +2,8 @@
 
 Get a list of records in a specific table. Start the listing at a specific offset. Specify what fields should be included in the record together with a specific filter formula, the number of records per page. Specify how the record list should be sorted and from which view of the table. This method is an asynchronous operation.
 
-* Namespace:* AirtableApiClient
-* Assembly:* AirtableApiClient.dll
+**Namespace:** AirtableApiClient
+**Assembly:** AirtableApiClient.dll
 
 ## Syntax
 ```
