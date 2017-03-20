@@ -24,7 +24,7 @@ The AirtableBase type exposes the following members.
 | [RetrieveRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/RetrieveRecord) | Retrieve a record with a specific id from a specific table. |
 | [CreateRecord(string, Fields, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/CreateRecord) | Create a record in a specific table using information provided by caller.|
 | [UpdateRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/UpdateRecord) | Update a record with a specific ID in a specific table |
-| ReplaceRecord(string, Fields, string, typeCast) | Replace a record with a specific ID in a specific table |
+| [ReplaceRecord(string, Fields, string, typeCast)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ReplaceRecord) | Replace a record with a specific ID in a specific table |
 | DeleteRecord(string, string) | Delete a record with a specific ID in a specific table |
 | Dispose() | Dispose resource used by class |
 
