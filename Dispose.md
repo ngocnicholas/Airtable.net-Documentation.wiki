@@ -1,9 +1,11 @@
 # AirtableBase.Dispose Method()
 
-Update a record in a specific table using provided information.
+Releases the unmanaged resources and disposes of the managed resources used by the class.
 
 ## Syntax
 ```
         public void Dispose()
 
 ```
+### Implements
+IDisposable.Dispose()
