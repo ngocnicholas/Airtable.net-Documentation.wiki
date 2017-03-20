@@ -2,6 +2,10 @@
 
 Replace a record with a specific ID in a specific table using provided information as an asynchronous operation.
 
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
 ## Syntax
 ```
         public async Task<AirtableCreateUpdateReplaceRecordResponse> ReplaceRecord(
