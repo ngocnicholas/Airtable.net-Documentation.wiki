@@ -1,4 +1,4 @@
-# AirtableBase.RetrieveRecords Method(string, string)
+# AirtableBase.RetrieveRecord Method(string, string)
 
 Retrieve a record with a specific ID from a specific table.
 
