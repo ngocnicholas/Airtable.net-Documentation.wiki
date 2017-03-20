@@ -2,8 +2,9 @@
 
 Releases the unmanaged resources and disposes of the managed resources used by the class.
 
-### Namespace: AirtableApiClient
-### Assembly: AirtableApiClient.dll
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
 
 ## Syntax
 ```
