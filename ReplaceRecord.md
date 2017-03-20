@@ -29,6 +29,7 @@ Replace a record with a specific ID in a specific table using provided informati
     
 ### typeCast
     Type: bool
+    Enable/Disable automatic data conversion
 
 ### Return Value
 The task object representing the asynchronous operation.
