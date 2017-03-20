@@ -1,6 +1,6 @@
 # AirtableBase.ReplaceRecord Method(string, Fields, string, bool)
 
-Replace a record with a specific ID in a specific table using provided information.
+Replace a record with a specific ID in a specific table using provided information as an asynchronous operation.
 
 ## Syntax
 ```
@@ -26,3 +26,8 @@ Replace a record with a specific ID in a specific table using provided informati
 ### typeCast
     Type: bool
 
+### Return Value
+The task object representing the asynchronous operation.
+
+## Remarks
+This operation will not block. The returned task object will complete once the entire response including content is read.
