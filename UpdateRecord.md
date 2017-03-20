@@ -1,6 +1,6 @@
 # AirtableBase.UpdateRecord Method(string, Fields, string, bool)
 
-Update a record in a specific table using provided information.
+Update a record in a specific table using provided information as an asynchronous operation.
 
 ## Syntax
 ```
@@ -26,3 +26,8 @@ Update a record in a specific table using provided information.
 ### typeCast
     Type: bool
 
+### Return Value
+The task object representing the asynchronous operation.
+
+## Remarks
+This operation will not block. The returned task object will complete once the entire response including content is read.
