@@ -23,17 +23,7 @@ The AirtableBase type exposes the following members.
 | Name | Description |
 | --- | --- |
 | ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) | Called to get a list of records in the table specified by 'tableName'| 
-```
-        public async Task<AirtableListRecordsResponse> ListRecords(
-            string tableName,
-            string offset = null,
-            IEnumerable<string> fields = null,
-            string filterByFormula = null,
-            int? maxRecords = null,
-            int? pageSize = null,
-            IEnumerable<Sort> sort = null,
-            string view = null)
-```
+
 
 
 [Airtable]: http://www.airtable.com
