@@ -1,6 +1,6 @@
 # AirtableBase.CreateRecord Method(string, Fields, bool)
 
-Create a record in a specific table using provided information.
+Create a record in a specific table using provided information  as an asynchronous operation.
 
 ## Syntax
 ```
@@ -20,4 +20,10 @@ Create a record in a specific table using provided information.
     
 ### typeCast
     Type: bool
+
+### Return Value
+The task object representing the asynchronous operation.
+
+## Remarks
+This operation will not block. The returned task object ...
 
