@@ -1,6 +1,6 @@
 # AirtableBase.DeleteRecord Method(string, Fields, string, bool)
 
-Delete a record with a specific ID in a specific table.
+Delete a record with a specific ID in a specific table as an asynchronous operation.
 
 ## Syntax
 ```
@@ -18,4 +18,9 @@ Delete a record with a specific ID in a specific table.
 ### id
     ID of the record to be deleted.
 
+### Return Value
+The task object representing the asynchronous operation.
+
+## Remarks
+This operation will not block. The returned task object will complete once the entire response including content is read.
 
