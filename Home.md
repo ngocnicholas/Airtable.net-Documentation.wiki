@@ -56,6 +56,9 @@ The AirtableApiException exposes the following members.
 ### Properties
 | Name | Description |
 | --- | --- |
+| ErrorCode | gets or sets the error code of the exception |
+| ErrorName | gets or sets the name of error |
+| ErrorMessage | gets or sets the error message |
 --------------------------
 
 # AirtableUnrecognizedException Class
