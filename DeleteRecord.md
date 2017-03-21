@@ -37,9 +37,9 @@ This operation will not block. The returned task object will complete once the e
         public async Task<ApiTestResponse> AtApiClientDeleteRecordTest(string recordId)
         {
             string errorMessage = null;
-            using (AirtableBase bs = new AirtableBase(appKey, baseId))
+            using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
             {
-                Task<AirtableDeleteRecordResponse> task = bs.DeleteRecord(tableName, recordId);
+                Task<AirtableDeleteRecordResponse> task = airtableBase .DeleteRecord(tableName, recordId);
                 AirtableDeleteRecordResponse response = await task;
                 if (!response.Success)
                 {
