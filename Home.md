@@ -34,6 +34,7 @@ The AirtableBase type exposes the following members.
 
 [Airtable]: http://www.airtable.com
 
+----------------
 
 # AirtableUnrecognizedException Class
 
