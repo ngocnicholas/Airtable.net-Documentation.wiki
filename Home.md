@@ -70,14 +70,13 @@ The AirtableApiException exposes the following members.
 ## Syntax
 public class AirtableUnrecognizedException : AirtableApiException
 
+The AirtableUnrecognizedException type exposes the following members.
 
-```
-public AirtableUnrecognizedException(HttpStatusCode statusCode) : base(
-    statusCode, 
-    "Unrecognized Error", 
-    $"Airtable returned HTTP status code {statusCode}")
+## Constructor
 
-```
+| Name | Description |
+| --- | --- |
+| AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCode, "Unrecognized Error", $"Airtable returned HTTP status code {statusCode}" | Initializes an instance of AirtableUnrecognizedException |
 
 -------------------
 
@@ -96,10 +95,7 @@ The AirtableBadRequestException type exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| AirtableBadRequestException(): base(
-    HttpStatusCode.BadRequest, 
-    "Bad Request", 
-    "The request encoding is invalid; the request can't be parsed as a valid JSON.") | initializes a new instance of AirtableBadRequestException|
+| AirtableBadRequestException(): base(HttpStatusCode.BadRequest, "Bad Request", "The request encoding is invalid; the request can't be parsed as a valid JSON.") | initializes a new instance of AirtableBadRequestException|
 
 -------------------
 # AirtableUnauthorizedException Class
