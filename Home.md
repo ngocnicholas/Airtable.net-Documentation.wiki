@@ -72,7 +72,10 @@ public class AirtableUnrecognizedException : AirtableApiException
 
 
 ```
-public AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCode, "Unrecognized Error", $"Airtable returned HTTP status code {statusCode}")
+public AirtableUnrecognizedException(HttpStatusCode statusCode) : base(
+    statusCode, 
+    "Unrecognized Error", 
+    $"Airtable returned HTTP status code {statusCode}")
 
 ```
 
@@ -93,7 +96,10 @@ The AirtableBadRequestException type exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| AirtableBadRequestException(): base(HttpStatusCode.BadRequest, "Bad Request", "The request encoding is invalid; the request can't be parsed as a valid JSON.") | initializes a new instance of AirtableBadRequestException|
+| AirtableBadRequestException(): base(
+    HttpStatusCode.BadRequest, 
+    "Bad Request", 
+    "The request encoding is invalid; the request can't be parsed as a valid JSON.") | initializes a new instance of AirtableBadRequestException|
 
 -------------------
 # AirtableUnauthorizedException Class
