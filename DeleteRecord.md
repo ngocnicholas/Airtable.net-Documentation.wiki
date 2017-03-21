@@ -36,22 +36,24 @@ This operation will not block. The returned task object will complete once the e
 
         public async Task<ApiTestResponse> AtApiClientDeleteRecordTest(string recordId)
         {
-                using (AirtableBase bs = new AirtableBase(appKey, baseId))
+            string errorMessage = null;
+            using (AirtableBase bs = new AirtableBase(appKey, baseId))
+            {
+                Task<AirtableDeleteRecordResponse> task = bs.DeleteRecord(tableName, recordId);
+                AirtableDeleteRecordResponse response = await task;
+                if (!response.Success)
                 {
-                    Task<AirtableDeleteRecordResponse> task = bs.DeleteRecord(tableName, recordId);
-                    AirtableDeleteRecordResponse response = await task;
-                    if (!response.Success)
+                    if (response.AirtableApiError is AirtableApiException)
                     {
-                        if (response.AirtableApiError is AirtableApiException)
-                        {
-                            errorMessage = response.AirtableApiError.ErrorMessage;
-                        }
-                        else
-                        {
-                            errorMessage = "Unknown error";
-                        }
+                        errorMessage = response.AirtableApiError.ErrorMessage;
+                    }
+                    else
+                    {
+                        errorMessage = "Unknown error";
+                    }
                     }
                 }
-                return new ApiTestResponse(string.IsNullOrEmpty(errorMessage), errorMessage);
-}
+            }
+            return new ApiTestResponse(string.IsNullOrEmpty(errorMessage), errorMessage);
+        }
 ```
