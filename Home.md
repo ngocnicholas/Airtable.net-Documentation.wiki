@@ -111,7 +111,8 @@ The AirtableUnauthorizedExceptiontype exposes the following members.
 
 ## Constructor
 
-| Name | Description |
+| Name |
+| Description |
 | --- | --- |
 | AirtableUnauthorizedException(: base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.") | initializes a new instance of AirtableUnauthorizedException |
 
@@ -126,10 +127,14 @@ The AirtableUnauthorizedExceptiontype exposes the following members.
 ## Syntax
 public AirtablePaymentRequiredException: AirtableApiException
 
-```
-public AirtablePaymentRequiredException() : base(HttpStatusCode.PaymentRequired, "Payment Required", "The account associated with the API key making requests hits a quota that can be increased by upgrading the Airtable account plan.")
+The AirtablePaymentRequiredException exposes the following members.
 
-```
+## Constructor
+
+| Name |
+| Description |
+| --- | --- |
+| AirtablePaymentRequiredException() : base(HttpStatusCode.PaymentRequired, "Payment Required", "The account associated with the API key making requests hits a quota that can be increased by upgrading the [Airtable] account plan.") | Initializes an instance of AirtablePaymentRequiredException. |
 
 ------------------------------------
 
