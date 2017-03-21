@@ -30,30 +30,19 @@ This operation will not block. The returned task object will complete once the e
 
 ## Example
 ```
-        readonly string baseId = "appxxxyyyzzzAbcd";
-        readonly string appKey = "keyczzttiinnn3Bs";  
-        readonly string tableName = "Artists";
+        readonly string baseId = YOUR_BASE_ID;
+        readonly string appKey = YOUR_APP_KEY;  
 
-        public async Task<ApiTestResponse> AtApiClientDeleteRecordTest(string recordId)
+        public async Task DeleteRecordTest(string tableName, string recordId)
         {
             string errorMessage = null;
             using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
             {
-                Task<AirtableDeleteRecordResponse> task = airtableBase .DeleteRecord(tableName, recordId);
-                AirtableDeleteRecordResponse response = await task;
-                if (!response.Success)
-                {
-                    if (response.AirtableApiError is AirtableApiException)
-                    {
-                        errorMessage = response.AirtableApiError.ErrorMessage;
-                    }
-                    else
-                    {
-                        errorMessage = "Unknown error";
-                    }
-                    }
-                }
+                Task<AirtableDeleteRecordResponse> task = airtableBase.DeleteRecord(tableName, recordId);
+                var response = await task;
+                Assert.IsTrue(response.Success);
+                Assert.IsTrue(response.Deleted);
+                Assert.IsTrue(string.Compare((string)response.Id, recordId) == 0);
             }
-            return new ApiTestResponse(string.IsNullOrEmpty(errorMessage), errorMessage);
         }
 ```
