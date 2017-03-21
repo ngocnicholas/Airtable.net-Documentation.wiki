@@ -114,7 +114,7 @@ The AirtableUnauthorizedExceptiontype exposes the following members.
 | Name |
 | Description |
 | --- | --- |
-| AirtableUnauthorizedException(: base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.") | initializes a new instance of AirtableUnauthorizedException |
+| AirtableUnauthorizedException(): base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.") | initializes a new instance of AirtableUnauthorizedException |
 
 ---------------
 
