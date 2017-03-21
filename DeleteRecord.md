@@ -28,3 +28,22 @@ The task object representing the asynchronous operation.
 ## Remarks
 This operation will not block. The returned task object will complete once the entire response including content is read.
 
+## Example
+```
+                using (AirtableBase bs = new AirtableBase(_appKey, _baseId))
+                {
+                    Task<AirtableDeleteRecordResponse> testTask = bs.DeleteRecord(tableName, foundRecord.KeyRecordId());
+                    AirtableDeleteRecordResponse response = await testTask;
+                    if (!response.Success)
+                    {
+                        if (response.AirtableApiError is AirtableApiException)
+                        {
+                            errorMessage = response.AirtableApiError.ErrorMessage;
+                        }
+                        else
+                        {
+                            errorMessage = "Unknown error";
+                        }
+                    }
+                }
+```
