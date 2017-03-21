@@ -54,21 +54,27 @@ This operation will not block. The returned task object will complete once the e
 
 ## Example
 ```
-        readonly string _baseId = "appxxxyyyzzzAbcd";       // Identifies the base created using Airtable. A Base contains one or more tables.
-        readonly string _appKey = "keyczzttiinnn3Bs";       // API key, base specific, carries the same privileges as your user account
-                                                             // Authenticate to the API by providing your API key 
-        readonly string tableName = "Artists";               // Name of a table in the base identified by _baseId
+        readonly string baseId = "appxxxyyyzzzAbcd";
+        readonly string appKey = "keyczzttiinnn3Bs";  
+        readonly string tableName = "Artists";
 
-        public async Task<ApiTestResponse> AtApiClientListRecordsTest()
+        public async Task<ApiTestResponse> AtApiClientListRecordsTest(
+            string recordName = null,
+            string recordId = null,
+            IEnumerable<string> fieldsArray = null,
+            string filterByFormula = null,
+            int? maxRecords = null,
+            int? pageSize = null,
+            IEnumerable<Sort> sort = null,
+            string view = null)
         {
             string offset = null;
             string errorMessage = null;
             var records = new List<AirtableRecord>();
-            bool foundMatchingRecord = false;
 
             try
             {
-                using (AirtableBase airtableBase = new AirtableBase(_appKey, _baseId))
+                using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
                 {
                     do
                     {
@@ -78,7 +84,9 @@ This operation will not block. The returned task object will complete once the e
                             fieldsArray, 
                             filterByFormula, 
                             maxRecords, 
-                            pageSize, sort, view);
+                            pageSize, 
+                            sort, 
+                            view);
 
                         AirtableListRecordsResponse response = await task;
 
