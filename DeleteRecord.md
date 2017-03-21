@@ -30,10 +30,16 @@ This operation will not block. The returned task object will complete once the e
 
 ## Example
 ```
-                using (AirtableBase bs = new AirtableBase(_appKey, _baseId))
+        readonly string baseId = "appxxxyyyzzzAbcd";
+        readonly string appKey = "keyczzttiinnn3Bs";  
+        readonly string tableName = "Artists";
+
+        public async Task<ApiTestResponse> AtApiClientDeleteRecordTest(string recordId)
+        {
+                using (AirtableBase bs = new AirtableBase(appKey, baseId))
                 {
-                    Task<AirtableDeleteRecordResponse> testTask = bs.DeleteRecord(tableName, foundRecord.KeyRecordId());
-                    AirtableDeleteRecordResponse response = await testTask;
+                    Task<AirtableDeleteRecordResponse> task = bs.DeleteRecord(tableName, recordId);
+                    AirtableDeleteRecordResponse response = await task;
                     if (!response.Success)
                     {
                         if (response.AirtableApiError is AirtableApiException)
@@ -46,4 +52,6 @@ This operation will not block. The returned task object will complete once the e
                         }
                     }
                 }
+                return new ApiTestResponse(string.IsNullOrEmpty(errorMessage), errorMessage);
+}
 ```
