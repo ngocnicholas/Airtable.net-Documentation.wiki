@@ -42,8 +42,11 @@ The AirtableBase type exposes the following members.
 **Assembly:** AirtableApiClient.dll
 
 ## Syntax
-```
 public class AirtableUnrecognizedException : AirtableApiException
+```
+public AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCode, "Unrecognized Error", $"Airtable returned HTTP status code {statusCode}")
+{
+}
 
 ```
 
