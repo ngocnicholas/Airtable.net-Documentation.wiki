@@ -34,6 +34,7 @@ The AirtableBase type exposes the following members.
 
 [Airtable]: http://www.airtable.com
 
+
 # AirtableUnrecognizedException Class
 
 **Namespace:** AirtableApiClient
@@ -71,4 +72,18 @@ public AirtablePaymentRequiredException() : base(HttpStatusCode.PaymentRequired,
 }
 
 ```
+
+# AirtableForbiddenException Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+```
+public AirtableForbiddenException() : base(HttpStatusCode.Forbidden, "Forbidden", "Accessing a protected resource with API credentials that don't have access to that resource.")
+{
+}
+```
+
 
