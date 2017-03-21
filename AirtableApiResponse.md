@@ -20,7 +20,7 @@ The AirtableApiResponseexposes the following members.
 ## Properties
 | Name | Description |
 | --- | --- |
-| Success| gets or sets he result of the operation |
+| Success| gets the result of the operation |
 | AirtableApiError| gets the exception caught, if any, in the operation |
 
 --------------------------
@@ -40,8 +40,8 @@ The AirtableListRecordsResponse type exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| AirtableListRecordsResponse (AirtableApiException error) : base(error) | Initializes an instance of AirtableListRecordsResponse |
-| AirtableListRecordsResponse (AirtableRecordList recordList) : base() | Initializes an instance of AirtableListRecordsResponse |
+| AirtableListRecordsResponse (AirtableApiException) | Initializes an instance of AirtableListRecordsResponse |
+| AirtableListRecordsResponse (AirtableRecordList) | Initializes an instance of AirtableListRecordsResponse |
 
 ## Properties
 | Name | Description |
@@ -73,4 +73,31 @@ The AirtableRetrieveRecordResponse type exposes the following members.
 | Name | Description |
 | --- | --- |
 | Record | gets the record retrieved |
+
+----------------------
+
+# AirtableCreateUpdateReplaceRecordResponse Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public class AirtableCreateUpdateReplaceRecordResponse : AirtableApiResponse
+
+The AirtableCreateUpdateReplaceRecordResponse type exposes the following members.
+
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| AirtableCreateUpdateReplaceRecordResponse (AirtableApiException) | Initializes an instance of AirtableCreateUpdateReplaceRecordResponse |
+| AirtableCreateUpdateReplaceRecordResponse (AirtableRecord) | Initializes an instance of AirtableCreateUpdateReplaceRecordResponse |
+
+## Properties
+| Name | Description |
+| --- | --- |
+| Record | gets the record created, updated, or replaced in the operation |
+
+
 
