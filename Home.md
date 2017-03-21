@@ -145,10 +145,13 @@ The AirtablePaymentRequiredException exposes the following members.
 ## Syntax
 public AirtableForbiddenException: AirtableApiException
 
-```
-public AirtableForbiddenException() : base(HttpStatusCode.Forbidden, "Forbidden", "Accessing a protected resource with API credentials that don't have access to that resource.")
+The AirtableForbiddenException exposes the following members.
 
-```
+## Constructor
+
+| Name | Description |
+| --- | --- |
+| AirtableForbiddenException() : base(HttpStatusCode.Forbidden, "Forbidden", "Accessing a protected resource with API credentials that don't have access to that resource.") | Initialized an instance of AirtableForbiddenException. |
 
 -------------------
 
@@ -161,10 +164,13 @@ public AirtableForbiddenException() : base(HttpStatusCode.Forbidden, "Forbidden"
 ## Syntax
 public AirtableNotFoundException: AirtableApiException
 
-```
-public AirtableNotFoundException() : base(HttpStatusCode.NotFound, "Not Found", "Route or resource is not found. This error is returned when the request hits an undefined route, or if the resource doesn't exist (e.g. has been deleted).")
+The AirtableNotFoundException exposes the following members.
 
-```
+## Constructor
+
+| Name | Description |
+| --- | --- |
+| AirtableNotFoundException() : base(HttpStatusCode.NotFound, "Not Found", "Route or resource is not found. This error is returned when the request hits an undefined route, or if the resource doesn't exist (e.g. has been deleted).") | Initializes an instance of AirtableNotFoundException. |
 
 --------------------
 
@@ -177,10 +183,13 @@ public AirtableNotFoundException() : base(HttpStatusCode.NotFound, "Not Found", 
 ## Syntax
 public AirtableRequestEntityTooLargeException: AirtableApiException
 
-```
-public AirtableRequestEntityTooLargeException() : base(HttpStatusCode.RequestEntityTooLarge, "Request Entity Too Large", "The request exceeded the maximum allowed payload size. You shouldn't encounter this under normal use.")
+The AirtableRequestEntityTooLargeException exposes the following members.
 
-```
+## Constructor
+
+| Name | Description |
+| --- | --- |
+| AirtableRequestEntityTooLargeException() : base(HttpStatusCode.RequestEntityTooLarge, "Request Entity Too Large", "The request exceeded the maximum allowed payload size. You shouldn't encounter this under normal use.") | Initializes an instance of AirtableRequestEntityTooLargeException. |
 
 ------------------
 
@@ -193,11 +202,13 @@ public AirtableRequestEntityTooLargeException() : base(HttpStatusCode.RequestEnt
 ## Syntax
 public AirtableInvalidRequestException: AirtableApiException
 
-```
-public AirtableInvalidRequestException() : base((HttpStatusCode)422, "Invalid Request", "The request data is invalid. This includes most of the base-specific validations. You will receive a detailed error message and code pointing to the exact issue.")
+The AirtableInvalidRequestException exposes the following members.
 
-```
+## Constructor
 
+| Name | Description |
+| --- | --- |
+| AirtableInvalidRequestException() : base((HttpStatusCode)422, "Invalid Request", "The request data is invalid. This includes most of the base-specific validations. You will receive a detailed error message and code pointing to the exact issue.") | Initializes an instance of AirtableInvalidRequestException. |
 
 
 
