@@ -54,13 +54,11 @@ This operation will not block. The returned task object will complete once the e
 
 ## Example
 ```
-        readonly string baseId = "appxxxyyyzzzAbcd";
-        readonly string appKey = "keyczzttiinnn3Bs";  
-        readonly string tableName = "Artists";
+        readonly string baseId = YOUR_BASE_ID;
+        readonly string appKey = YOUR_APP_KEY;  
 
-        public async Task<ApiTestResponse> AtApiClientListRecordsTest(
-            string recordName = null,
-            string recordId = null,
+        public async Task<ApiTestResponse> ListRecordsTest(
+            string tableName,
             IEnumerable<string> fieldsArray = null,
             string filterByFormula = null,
             int? maxRecords = null,
