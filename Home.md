@@ -86,4 +86,47 @@ public AirtableForbiddenException() : base(HttpStatusCode.Forbidden, "Forbidden"
 }
 ```
 
+# AirtableNotFoundExceptionClass
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+```
+public AirtableNotFoundException() : base(HttpStatusCode.NotFound, "Not Found", "Route or resource is not found. This error is returned when the request hits an undefined route, or if the resource doesn't exist (e.g. has been deleted).")
+{
+}
+
+```
+
+# AirtableRequestEntityTooLargeException Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+```
+public AirtableRequestEntityTooLargeException() : base(HttpStatusCode.RequestEntityTooLarge, "Request Entity Too Large", "The request exceeded the maximum allowed payload size. You shouldn't encounter this under normal use.")
+{
+}
+
+```
+
+# AirtableInvalidRequestExceptionClass
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+```
+public AirtableInvalidRequestException() : base((HttpStatusCode)422, "Invalid Request", "The request data is invalid. This includes most of the base-specific validations. You will receive a detailed error message and code pointing to the exact issue.")
+{
+}
+```
+
+
+
 
