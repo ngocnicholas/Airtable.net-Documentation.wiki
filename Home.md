@@ -19,7 +19,7 @@ The AirtableBase type exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| AirtableBase(string, baseId) | initializes a new instance of AirtableBase with a specific API key and a specific Base ID |
+| public AirtableBase(string, baseId) | initializes a new instance of AirtableBase with a specific API key and a specific Base ID |
 
 ## Methods
 | Name | Description |
@@ -44,10 +44,20 @@ The AirtableBase type exposes the following members.
 ## Syntax
 public abstract class AirtableApiException : Exception
 
-```
-protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) : base($"{errorName} - {errorCode}: {errorMessage}")
+The AirtableApiException exposes the following members.
 
-```
+## Constructor
+'protected' because AirtableApiException is an abstract class
+
+| Name | Description |
+| --- | --- |
+| protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) : base($"{errorName} - {errorCode}: {errorMessage}") | initializes the members of the base class when a derived class is instantiated. |
+
+### Properties
+| Name | Description |
+| --- | --- |
+--------------------------
+
 # AirtableUnrecognizedException Class
 
 **Namespace:** AirtableApiClient
@@ -56,6 +66,8 @@ protected AirtableApiException(HttpStatusCode errorCode, string errorName, strin
 
 ## Syntax
 public class AirtableUnrecognizedException : AirtableApiException
+
+
 ```
 public AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCode, "Unrecognized Error", $"Airtable returned HTTP status code {statusCode}")
 
@@ -72,10 +84,13 @@ public AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCod
 ## Syntax
 public AirtableBadRequestException : AirtableApiException
 
-```
-public AirtableBadRequestException() : base(HttpStatusCode.BadRequest, "Bad Request", "The request encoding is invalid; the request can't be parsed as a valid JSON.")
+The AirtableBadRequestException type exposes the following members.
 
-```
+## Constructor
+
+| Name | Description |
+| --- | --- |
+| AirtableBadRequestException(): base(HttpStatusCode.BadRequest, "Bad Request", "The request encoding is invalid; the request can't be parsed as a valid JSON.") | initializes a new instance of AirtableBadRequestException|
 
 -------------------
 # AirtableUnauthorizedException Class
@@ -87,10 +102,14 @@ public AirtableBadRequestException() : base(HttpStatusCode.BadRequest, "Bad Requ
 ## Syntax
 public AirtableUnauthorizedException: AirtableApiException
 
-```
-public AirtableUnauthorizedException() : base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.")
+The AirtableUnauthorizedExceptiontype exposes the following members.
 
-```
+## Constructor
+
+| Name | Description |
+| --- | --- |
+| AirtableUnauthorizedException(: base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.") | initializes a new instance of AirtableUnauthorizedException |
+
 ---------------
 
 # AirtablePaymentRequiredException Class
