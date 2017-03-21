@@ -17,7 +17,7 @@ The AirtableApiResponseexposes the following members.
 | AirtableApiResponse() | initializes the members of the base class when a derived class is instantiated. |
 | AirtableApiResponse(AirtableApiException) | initializes the members of the base class when a derived class is instantiated. |
 
-### Properties
+## Properties
 | Name | Description |
 | --- | --- |
 | Success| gets or sets he result of the operation |
@@ -43,10 +43,34 @@ The AirtableListRecordsResponse type exposes the following members.
 | AirtableListRecordsResponse (AirtableApiException error) : base(error) | Initializes an instance of AirtableListRecordsResponse |
 | AirtableListRecordsResponse (AirtableRecordList recordList) : base() | Initializes an instance of AirtableListRecordsResponse |
 
-### Properties
+## Properties
 | Name | Description |
 | --- | --- |
 | Records | gets the record list |
-| Offset| gets the offset for the next call to ListRecords |
+| Offset| gets the offset for the next page of the record list |
 
 ----------------------
+
+# AirtableRetrieveRecordResponse Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public class AirtableRetrieveRecordResponse : AirtableApiResponse
+
+The AirtableRetrieveRecordResponse type exposes the following members.
+
+## Constructors
+
+| Name | Description |
+| --- | --- |
+| AirtableRetrieveRecordResponse (AirtableApiException) | Initializes an instance of AirtableRetrieveRecordResponse |
+| AirtableRetrieveRecordResponse (AirtableRecord) | Initializes an instance of AirtableRetrieveRecordResponse |
+
+## Properties
+| Name | Description |
+| --- | --- |
+| Record | gets the record retrieved |
+
