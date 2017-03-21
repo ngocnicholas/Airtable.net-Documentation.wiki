@@ -67,6 +67,22 @@ public AirtableBadRequestException() : base(HttpStatusCode.BadRequest, "Bad Requ
 
 ```
 
+-------------------
+# AirtableUnauthorizedException Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApi.dll
+
+## Syntax
+public AirtableUnauthorizedException: AirtableApiException
+
+```
+public AirtableUnauthorizedException() : base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.")
+{
+}
+
+```
 ---------------
 
 # AirtablePaymentRequiredException Class
