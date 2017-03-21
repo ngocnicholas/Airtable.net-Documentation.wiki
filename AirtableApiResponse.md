@@ -20,24 +20,33 @@ The AirtableApiResponseexposes the following members.
 ### Properties
 | Name | Description |
 | --- | --- |
-| Success| gets or sets the result of the operation |
-| AirtableApiError| gets or sets the exception caught, if any, in the operation |
+| Success| gets or sets he result of the operation |
+| AirtableApiError| gets the exception caught, if any, in the operation |
 
 --------------------------
 
-# AirtableUnrecognizedException Class
+# AirtableListRecordsResponseClass
 
 **Namespace:** AirtableApiClient
 
 **Assembly:** AirtableApiClient.dll
 
 ## Syntax
-public class AirtableUnrecognizedException : AirtableApiException
+public class AirtableListRecordsResponse: AirtableApiResponse
 
-The AirtableUnrecognizedException type exposes the following members.
+The AirtableListRecordsResponse type exposes the following members.
 
 ## Constructor
 
 | Name | Description |
 | --- | --- |
-| AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCode, "Unrecognized Error", $"Airtable returned HTTP status code {statusCode}" | Initializes an instance of AirtableUnrecognizedException |
+| AirtableListRecordsResponse (AirtableApiException error) : base(error) | Initializes an instance of AirtableListRecordsResponse |
+| AirtableListRecordsResponse (AirtableRecordList recordList) : base() | Initializes an instance of AirtableListRecordsResponse |
+
+### Properties
+| Name | Description |
+| --- | --- |
+| Records | gets the record list |
+| Offset| gets the offset for the next call to ListRecords |
+
+----------------------
