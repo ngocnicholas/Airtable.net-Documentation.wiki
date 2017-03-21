@@ -35,7 +35,19 @@ The AirtableBase type exposes the following members.
 [Airtable]: http://www.airtable.com
 
 ----------------
+# AirtableApiException
 
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public abstract class AirtableApiException : Exception
+
+```
+protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) : base($"{errorName} - {errorCode}: {errorMessage}")
+
+```
 # AirtableUnrecognizedException Class
 
 **Namespace:** AirtableApiClient
@@ -46,8 +58,6 @@ The AirtableBase type exposes the following members.
 public class AirtableUnrecognizedException : AirtableApiException
 ```
 public AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCode, "Unrecognized Error", $"Airtable returned HTTP status code {statusCode}")
-{
-}
 
 ```
 
@@ -79,8 +89,6 @@ public AirtableUnauthorizedException: AirtableApiException
 
 ```
 public AirtableUnauthorizedException() : base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.")
-{
-}
 
 ```
 ---------------
@@ -96,8 +104,6 @@ public AirtablePaymentRequiredException: AirtableApiException
 
 ```
 public AirtablePaymentRequiredException() : base(HttpStatusCode.PaymentRequired, "Payment Required", "The account associated with the API key making requests hits a quota that can be increased by upgrading the Airtable account plan.")
-{
-}
 
 ```
 
@@ -114,8 +120,6 @@ public AirtableForbiddenException: AirtableApiException
 
 ```
 public AirtableForbiddenException() : base(HttpStatusCode.Forbidden, "Forbidden", "Accessing a protected resource with API credentials that don't have access to that resource.")
-{
-}
 
 ```
 
@@ -132,8 +136,6 @@ public AirtableNotFoundException: AirtableApiException
 
 ```
 public AirtableNotFoundException() : base(HttpStatusCode.NotFound, "Not Found", "Route or resource is not found. This error is returned when the request hits an undefined route, or if the resource doesn't exist (e.g. has been deleted).")
-{
-}
 
 ```
 
@@ -150,8 +152,6 @@ public AirtableRequestEntityTooLargeException: AirtableApiException
 
 ```
 public AirtableRequestEntityTooLargeException() : base(HttpStatusCode.RequestEntityTooLarge, "Request Entity Too Large", "The request exceeded the maximum allowed payload size. You shouldn't encounter this under normal use.")
-{
-}
 
 ```
 
@@ -168,8 +168,6 @@ public AirtableInvalidRequestException: AirtableApiException
 
 ```
 public AirtableInvalidRequestException() : base((HttpStatusCode)422, "Invalid Request", "The request data is invalid. This includes most of the base-specific validations. You will receive a detailed error message and code pointing to the exact issue.")
-{
-}
 
 ```
 
