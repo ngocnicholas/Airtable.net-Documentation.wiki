@@ -44,7 +44,6 @@ This operation will not block. The returned task object will complete once the e
 
         using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
         {
-laceRecordResponse> task = airtableBase.CreateRecord(tableName, fields, true);
             var fields = new Fields();
             fields.AddField("Name", "Pablo Picasso Replaced");
             fields.AddField("On Display?", true);
@@ -55,7 +54,7 @@ laceRecordResponse> task = airtableBase.CreateRecord(tableName, fields, true);
             attachmentList.Add(attachment1);
             fields.AddField("Attachments", attachmentList);
 
-            Task<AirtableCreateUpdateReplaceRecordResponse> task = airtableBase.ReplaceRecord(tableName, fields, YOUR_RECORD_ID);
+            Task<AirtableCreateUpdateReplaceRecordResponse> task = airtableBase.ReplaceRecord(tableName, fields, ID_OF_RECORD_TO_BE_REPLACED);
             var response = await task;
 
             if (!response.Success)
