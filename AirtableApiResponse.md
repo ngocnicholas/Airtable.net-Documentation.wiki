@@ -125,7 +125,7 @@ The AirtableDeleteRecordResponse type exposes the following members.
 | Id | ID of the supposed deleted record |
 
 -------------
-[[Xception-Link]|AirtableApiException]]
+[[Xception-Link|AirtableApiException]]
 
 
 
