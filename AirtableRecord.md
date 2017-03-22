@@ -1,4 +1,4 @@
-# AirtableRecordList Class
+# AirtableRecord Class
 
 **Namespace:** AirtableApiClient
 
