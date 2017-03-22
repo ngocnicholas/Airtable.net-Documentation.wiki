@@ -16,8 +16,9 @@ Default constructor
 
 | Name | Description |
 | --- | --- |
-| Offset | Gets the offset of record, if non-null, for the next page of the record lists. |
-| Records | Gets the an array of Airtable records. |
+| Id| Gets the unique ID of the record.
+| CreatedTime| Gets the created time of the record. |
+| Fields | Gets a dictionary of <name, value> pairs representing all fields of this record. |
 
 ## Methods
 
