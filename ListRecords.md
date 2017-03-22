@@ -90,7 +90,7 @@ This operation will not block. The returned task object will complete once the e
 
                         if (response.Success)
                         {
-                            records = response.Records.ToList();
+                            records.AddRange(response.Records.ToList());
                             offset = response.Offset;
                         }
                         else if (response.AirtableApiError is AirtableApiException)
