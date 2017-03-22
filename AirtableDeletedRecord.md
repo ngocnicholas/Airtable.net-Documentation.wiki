@@ -1,0 +1,1 @@
+# AirtableDeletedRecord Class
