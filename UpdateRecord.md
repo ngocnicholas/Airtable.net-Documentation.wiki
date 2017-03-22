@@ -51,4 +51,25 @@ This operation will not block. The returned task object will complete once the e
 
             Task<AirtableCreateUpdateReplaceRecordResponse> task = airtableBase.UpdateRecord(tableName, fields, ID_OF_RECORD_TO_UPDATE);
             var response = await task;
-```
+
+            if (!response.Success)
+            {
+                string errorMessage = null;
+                if (response.AirtableApiError is AirtableApiException)
+                {
+                    errorMessage = response.AirtableApiError.ErrorMessage;
+                }
+                else
+                {
+                    errorMessage = "Unknown error";
+                }
+                / Report errorMessage
+            }/
+            else
+            {
+                var record = response.Record;
+                // Do something with your created record.
+            }
+        }
+
+``````
