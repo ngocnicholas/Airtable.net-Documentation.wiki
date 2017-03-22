@@ -39,10 +39,16 @@ This operation will not block. The returned task object will complete once the e
 
 ## Example
 ```
+
+        readonly string baseId = YOUR_BASE_ID;
+        readonly string appKey = YOUR_APP_KEY;  
+
+        using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
+        {
             var fields = new Fields();
             fields.AddField("Name", "Pablo Picasso Updated");
             fields.AddField("On Display?", true);
 
-            Task<AirtableCreateUpdateReplaceRecordResponse> task = airtableBase.UpdateRecord(tableName, fields, ID_OF_RECORD_TO_BE_UPDATED);
+            Task<AirtableCreateUpdateReplaceRecordResponse> task = airtableBase.UpdateRecord(tableName, fields, ID_OF_RECORD_TO_UPDATE);
             var response = await task;
 ```
