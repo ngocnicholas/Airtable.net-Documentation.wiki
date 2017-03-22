@@ -34,6 +34,6 @@ Default constructor
 
 | Name | Description |
 | --- | --- |
-| Field | Gets the offset of record, if non-null, for the next page of the record lists. |
+| Field | Gets and sets the name of the field of which its values are to be sorted. |
 | Direction | Gets and Sets the sorting direction. |
 
