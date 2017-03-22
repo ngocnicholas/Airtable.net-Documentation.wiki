@@ -36,3 +36,13 @@ The task object representing the asynchronous operation.
 
 ## Remarks
 This operation will not block. The returned task object will complete once the entire response including content is read.
+
+## Example
+```
+            var fields = new Fields();
+            fields.AddField("Name", "Pablo Picasso Updated");
+            fields.AddField("On Display?", true);
+
+            Task<AirtableCreateUpdateReplaceRecordResponse> task = airtableBase.UpdateRecord(tableName, fields, ID_OF_RECORD_TO_BE_UPDATED);
+            var response = await task;
+```
