@@ -1,0 +1,5 @@
+# AirtableRecordList
+
+## Syntax
+
+## Properties
