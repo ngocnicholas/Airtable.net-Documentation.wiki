@@ -16,14 +16,11 @@ The SortDirection type exposes 2 members.
 
 ------------------------------------
 
-# Sort Class
+# Sort Type
 
 **Namespace:** AirtableApiClient
 
 **Assembly:** AirtableApiClient.dll
-
-## Syntax
-public class Sort 
 
 The Sort type exposes the following members.
 
@@ -36,4 +33,31 @@ Default constructor
 | --- | --- |
 | Field | Gets and sets the name of the field of which its values are to be sorted. |
 | Direction | Gets and Sets the sorting direction. |
+
+-----------------------------------------
+# Field Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public class Field
+
+The Field type exposes the following members.
+
+## Constructors
+Default constructor
+
+## Properties
+
+| Name | Description |
+| --- | --- |
+| FieldsCollection | Gets and sets a collection of <field-name, field-value> pairs | 
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| AddField | Add a <name, value> pair represent a field name and its value to the collection of fields. |
 
