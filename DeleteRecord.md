@@ -33,16 +33,23 @@ This operation will not block. The returned task object will complete once the e
         readonly string baseId = YOUR_BASE_ID;
         readonly string appKey = YOUR_APP_KEY;  
 
-        public async Task DeleteRecordTest(string tableName, string recordId)
+        using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
         {
-            string errorMessage = null;
-            using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
+            Task<AirtableDeleteRecordResponse> task = airtableBase.DeleteRecord(tableName, recordId);
+            var response = await task;
+            if (!response.Success)
             {
-                Task<AirtableDeleteRecordResponse> task = airtableBase.DeleteRecord(tableName, recordId);
-                var response = await task;
-                Assert.IsTrue(response.Success);
-                Assert.IsTrue(response.Deleted);
-                Assert.IsTrue(string.Compare((string)response.Id, recordId) == 0);
+                string errorMessage = null;
+                if (response.AirtableApiError is AirtableApiException)
+                {
+                    errorMessage = response.AirtableApiError.ErrorMessage;
+                }
+                else
+                {
+                    errorMessage = "Unknown error";
+                }
+                // Report errorMessage
             }
         }
+
 ```
