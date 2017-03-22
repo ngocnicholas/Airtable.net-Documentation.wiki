@@ -63,12 +63,12 @@ This operation will not block. The returned task object will complete once the e
                 {
                     errorMessage = "Unknown error";
                 }
-                / Report errorMessage
-            }/
+                // Report errorMessage
+            }
             else
             {
                 var record = response.Record;
-                // Do something with your created record.
+                // Do something with your updated record.
             }
         }
 
