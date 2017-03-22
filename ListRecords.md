@@ -57,7 +57,7 @@ This operation will not block. The returned task object will complete once the e
         readonly string baseId = YOUR_BASE_ID;
         readonly string appKey = YOUR_APP_KEY;  
 
-        public async Task<ApiTestResponse> ListRecordsTest(
+        public async Task<List<AirtableRecords>> ListRecordsTest(
             string tableName,
             IEnumerable<string> fieldsArray = null,
             string filterByFormula = null,
@@ -74,6 +74,11 @@ This operation will not block. The returned task object will complete once the e
             {
                 using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
                 {
+                    //
+                    // Only use a 'do while' loop if you want to get multiple pages
+                    // of records.
+                    //
+
                     do
                     {
                         Task<AirtableListRecordsResponse> task = airtableBase.ListRecords(
@@ -112,7 +117,12 @@ This operation will not block. The returned task object will complete once the e
                 errorMessage = e.Message;
             }
 
-            return new ApiTestResponse(string.IsNullOrEmpty(errorMessage), errorMessage, records);
+            if (!string.IsNullOrEmpty(errorMessage))
+            {
+                // Error reporting
+            }
+
+            return new AirtableRecordList(records.ToArray(), offset);
         }
 
 ```
