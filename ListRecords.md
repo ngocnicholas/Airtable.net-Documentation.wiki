@@ -57,41 +57,32 @@ This operation will not block. The returned task object will complete once the e
         readonly string baseId = YOUR_BASE_ID;
         readonly string appKey = YOUR_APP_KEY;  
 
-        public async Task<List<AirtableRecords>> ListRecordsTest(
-            string tableName,
-            IEnumerable<string> fieldsArray = null,
-            string filterByFormula = null,
-            int? maxRecords = null,
-            int? pageSize = null,
-            IEnumerable<Sort> sort = null,
-            string view = null)
+        string offset = null;
+        string errorMessage = null;
+        var records = new List<AirtableRecord>();
+
+        try
         {
-            string offset = null;
-            string errorMessage = null;
-            var records = new List<AirtableRecord>();
+           using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
+           {
+               //
+               // Only use a 'do while' loop if you want to get multiple pages
+               // of records.
+               //
 
-            try
-            {
-                using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
-                {
-                    //
-                    // Only use a 'do while' loop if you want to get multiple pages
-                    // of records.
-                    //
+               do
+               {
+                   Task<AirtableListRecordsResponse> task = airtableBase.ListRecords(
+                       YOUR_TABLE_NAME, 
+                       offset, 
+                       fieldsArray, 
+                       filterByFormula, 
+                       maxRecords, 
+                       pageSize, 
+                       sort, 
+                       view);
 
-                    do
-                    {
-                        Task<AirtableListRecordsResponse> task = airtableBase.ListRecords(
-                            tableName, 
-                            offset, 
-                            fieldsArray, 
-                            filterByFormula, 
-                            maxRecords, 
-                            pageSize, 
-                            sort, 
-                            view);
-
-                        AirtableListRecordsResponse response = await task;
+                   AirtableListRecordsResponse response = await task;
 
                         if (response.Success)
                         {
@@ -121,8 +112,12 @@ This operation will not block. The returned task object will complete once the e
             {
                 // Error reporting
             }
-
-            return new AirtableRecordList(records.ToArray(), offset);
+            else
+            {
+                // Do something with the retrieved record list and the offset
+                // for the next page of the record list.
+            }
+            
         }
 
 ```
