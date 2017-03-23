@@ -39,6 +39,11 @@ This operation will not block. The returned task object will complete once the e
 
 ## Example
 ```
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using AirtableApiClient;
 
         readonly string baseId = YOUR_BASE_ID;
         readonly string appKey = YOUR_APP_KEY;  
