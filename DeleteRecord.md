@@ -35,7 +35,7 @@ This operation will not block. The returned task object will complete once the e
 
         using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
         {
-            Task<AirtableDeleteRecordResponse> task = airtableBase.DeleteRecord(tableName, recordId);
+            Task<AirtableDeleteRecordResponse> task = airtableBase.DeleteRecord(YOUR_TABLE_NAME, ID_OF_RECORD_TO_DELETE);
             var response = await task;
             if (!response.Success)
             {
