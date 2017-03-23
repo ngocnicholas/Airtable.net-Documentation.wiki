@@ -38,13 +38,6 @@ This operation will not block. The returned task object will complete once the e
         {
             Task<AirtableRetrieveRecordResponse> task = airtableBase.RetrieveRecord(YOR_TABLE_NAME, ID_OF_RECORD_TO_RETRIEVE);
             var response = await task;
-            Assert.IsTrue(response.Success);
-            Assert.IsTrue(string.Compare(response.Record.Id, "recTvUcipNbHvX0S9") == 0);
-            Assert.IsTrue(string.Compare(response.Record.GetField("Name").ToString(), "Miya Ando") == 0);
-        va    r attachmentList = response.Record.GetAttachmentField("Attachments");
-            Assert.IsNotNull(attachmentList);
-            Assert.IsTrue(attachmentList.Count() == 4);
-
             if (!response.Success)
             {
                 string errorMessage = null;
