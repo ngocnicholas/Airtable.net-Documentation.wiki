@@ -41,8 +41,7 @@ This operation will not block. The returned task object will complete once the e
             Assert.IsTrue(response.Success);
             Assert.IsTrue(string.Compare(response.Record.Id, "recTvUcipNbHvX0S9") == 0);
             Assert.IsTrue(string.Compare(response.Record.GetField("Name").ToString(), "Miya Ando") == 0);
-
-            var attachmentList = response.Record.GetAttachmentField("Attachments");
+        va    r attachmentList = response.Record.GetAttachmentField("Attachments");
             Assert.IsNotNull(attachmentList);
             Assert.IsTrue(attachmentList.Count() == 4);
 
@@ -63,6 +62,10 @@ This operation will not block. The returned task object will complete once the e
             {
                 var record = response.Record;
                 // Do something with your retrieved record.
+                // Such as getting the attachmentList of the record if you
+                // know the Attachment field name
+                var attachmentList = response.Record.GetAttachmentField(YOUR_ATTACHMENT_FIELD_NAME);
+
             }
         }
 
