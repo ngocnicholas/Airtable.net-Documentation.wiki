@@ -73,7 +73,7 @@ This operation will not block. The returned task object will complete once the e
             else
             {
                 var record = response.Record;
-                // Do something with your created record.
+                // Do something with your replaced record.
             }
         }
 
