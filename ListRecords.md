@@ -82,42 +82,41 @@ This operation will not block. The returned task object will complete once the e
                        sort, 
                        view);
 
-                   AirtableListRecordsResponse response = await task;
+                    AirtableListRecordsResponse response = await task;
 
-                        if (response.Success)
-                        {
-                            records.AddRange(response.Records.ToList());
-                            offset = response.Offset;
-                        }
-                        else if (response.AirtableApiError is AirtableApiException)
-                        {
-                            errorMessage = response.AirtableApiError.ErrorMessage;
-                            break;
-                        }
-                        else
-                        {
-                            errorMessage = "Unknown error";
-                            break;
-                        }
-                    } while (offset != null);
-                }
+                    if (response.Success)
+                    {
+                        records.AddRange(response.Records.ToList());
+                        offset = response.Offset;
+                    }
+                    else if (response.AirtableApiError is AirtableApiException)
+                    {
+                        errorMessage = response.AirtableApiError.ErrorMessage;
+                        break;
+                    }
+                    else
+                    {
+                        errorMessage = "Unknown error";
+                        break;
+                    }
+                } while (offset != null);
             }
-
-            catch (Exception e)
-            {
-                errorMessage = e.Message;
-            }
-
-            if (!string.IsNullOrEmpty(errorMessage))
-            {
-                // Error reporting
-            }
-            else
-            {
-                // Do something with the retrieved record list and the offset
-                // for the next page of the record list.
-            }
-            
         }
+
+        catch (Exception e)
+        {
+            errorMessage = e.Message;
+        }
+
+        if (!string.IsNullOrEmpty(errorMessage))
+        {
+            // Error reporting
+        }
+        else
+        {
+            // Do something with the retrieved record list and the offset
+            // for the next page of the record list.
+        } 
+    }
 
 ```
