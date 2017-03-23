@@ -114,7 +114,7 @@ This operation will not block. The returned task object will complete once the e
         }
         else
         {
-            // Do something with the retrieved record list and the offset
+            // Do something with the retrieved _records_ and the _offset_
             // for the next page of the record list.
         } 
     }
