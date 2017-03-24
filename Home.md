@@ -13,30 +13,30 @@ It provides the namespace AritableApiClient which make available to the user the
 | AirtableApiException | Implements an Airtable record |
 | AirtableApiResponse | Implements an Airtable record |
 
-# AirtableBase
-# AirtableRecordList
-## AirtableRecord
-### AirtableAttachment
-#### Thumbnails
-##### Thumbnail
-### Fields
-#### Sort
-##### SortDirection
+1. AirtableBase
+2. AirtableRecordList
+  1. AirtableRecord
+    1. AirtableAttachment
+      1. Thumbnails
+        1. Thumbnail
+    2. Fields
+      1. Sort
+      2. SortDirection
 
-# AirtableApiException
-## AirtableUnrecognizedException
-## AirtableBadRequestException
-## AirtableUnauthorizedException
-## AirtablePaymentRequiredException
-## AirtableForbiddenException
-## AirtableNotFoundException
-## AirtableRequestEntityTooLargeException
-## AirtableInvalidRequestException
+3. AirtableApiException
+  1. AirtableUnrecognizedException
+  2. AirtableBadRequestException
+  3. AirtableUnauthorizedException
+  4. AirtablePaymentRequiredException
+  5. AirtableForbiddenException
+  6. AirtableNotFoundException
+  7. AirtableRequestEntityTooLargeException
+  8. AirtableInvalidRequestException
 
-# AirtableApiResponse
-## AirtableListRecordsResponse
-## AirtableRetrieveRecordResponse
-## AirtableCreateUpdateReplaceRecordResponse
-## AirtableDeleteRecordResponse
+4. AirtableApiResponse
+  1. AirtableListRecordsResponse
+  2. AirtableRetrieveRecordResponse
+  3. AirtableCreateUpdateReplaceRecordResponse
+  4. AirtableDeleteRecordResponse
 
 [Airtable]: http://www.airtable.com
