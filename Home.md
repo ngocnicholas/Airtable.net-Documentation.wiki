@@ -21,7 +21,7 @@ It provides the namespace AritableApiClient which make available to the user the
     5. [AirtableForbiddenException](AirtableForbiddenException)
     6. [AirtableNotFoundException](AirtableNotFoundException)
     7. [AirtableRequestEntityTooLargeException](AirtableRequestEntityTooLargeException)
-    8. AirtableInvalidRequestException
+    8. [AirtableInvalidRequestException](AirtableInvalidRequestException)
 4. [AirtableApiResponse](AirtableApiResponse)
     1. [AirtableListRecordsResponse](AirtableListRecordsResponse)
     2. [AirtableRetrieveRecordResponse](AirtableRetrieveRecordResponse)
