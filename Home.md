@@ -4,7 +4,7 @@ AirtableApiClient.dll Dynamic Link Library if the C# interface of [Airtable] API
 
 It provides the namespace AritableApiClient which make available to the user the followint classes.
 
-1. AirtableBase
+1. [AirtableBase](Airtable)
 2. AirtableRecordList
     1. AirtableRecord
         1. AirtableAttachment
