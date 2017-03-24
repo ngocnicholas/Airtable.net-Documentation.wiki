@@ -1,35 +1,15 @@
-Welcome to the AirtableAPIClient wiki!
+Welcome to the AirtableApiClient wiki!
 
 AirtableAPIClient is the C# interface of [Airtable] API Client.
 
-# AirtableBase Class
+AirtableApiClient.dll Dynamic Link Library if the C# interface of [Airtable] API client.
 
-Implements all the capabilities of [Airtable] API client.
+It provides the namespace AritableApiClient which make available to the user the followint classes.
 
-**Namespace:** AirtableApiClient
-
-**Assembly:** AirtableApiClient.dll
-
-## Syntax
-public class AirtableBase : IDisposable
-
-The AirtableBase type exposes the following members.
-
-## Constructor
-
-| Name | Description |
+| Name | Description|
 | --- | --- |
-| public AirtableBase(string, baseId) | initializes a new instance of AirtableBase with a specific API key and a specific Base ID |
-
-## Methods
-| Name | Description |
-| --- | --- |
-| [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ListRecords) | Get a list pf records in a specific table as an asynchronous operation. |
-| [RetrieveRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/RetrieveRecord) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
-| [CreateRecord(string, Fields, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/CreateRecord) | Create a record in a specific table using information provided by caller as an asynchronous operation.|
-| [UpdateRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/UpdateRecord) | Update a record with a specific ID in a specific table as an asynchronous operation. |
-| [ReplaceRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ReplaceRecord) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
-| [DeleteRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/DeleteRecord) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
-| [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
+| AirtableBase | Implements all the capabilities of [Airtable] API client.
+| AirtableRecord | Implements an Airtable record |
+| AirtableRecordList | Implements a record list returned by Airtable |
 
 [Airtable]: http://www.airtable.com
