@@ -13,15 +13,15 @@ It provides the namespace AritableApiClient which make available to the user the
 | AirtableApiException | Implements an Airtable record |
 | AirtableApiResponse | Implements an Airtable record |
 
-# 1. AirtableBase
-# 2. AirtableRecordList
-##  1. AirtableRecord
-###    1. AirtableAttachment
-####      1. Thumbnails
-#####        1. Thumbnail
-###    2. Fields
-##      1. Sort
-###      2. SortDirection
+1. AirtableBase
+2. AirtableRecordList
+    1. AirtableRecord
+        1. AirtableAttachment
+            1. Thumbnails
+               1. Thumbnail
+        2. Fields
+            1. Sort
+            2. SortDirection
 
 3. AirtableApiException
   1. AirtableUnrecognizedException
