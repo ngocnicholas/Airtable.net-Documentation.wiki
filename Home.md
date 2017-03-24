@@ -11,5 +11,14 @@ It provides the namespace AritableApiClient which make available to the user the
 | AirtableBase | Implements all the capabilities of [Airtable] API client.
 | AirtableRecord | Implements an Airtable record |
 | AirtableRecordList | Implements a record list returned by Airtable |
+| AirtableAttachment | Implements an Airtable record |
+| AirtableApiException | Implements an Airtable record |
+| AirtableApiResponse | Implements an Airtable record |
 
+# AirtableBase
+# AirtableRecordList
+## AirtableRecord
+## AirtableAttachment
+# AirtableApiException
+# AirtableApiResponse
 [Airtable]: http://www.airtable.com
