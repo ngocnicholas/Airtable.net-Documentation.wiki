@@ -1,7 +1,5 @@
 Welcome to the AirtableApiClient wiki!
 
-AirtableAPIClient is the C# interface of [Airtable] API Client.
-
 AirtableApiClient.dll Dynamic Link Library if the C# interface of [Airtable] API client.
 
 It provides the namespace AritableApiClient which make available to the user the followint classes.
@@ -18,7 +16,27 @@ It provides the namespace AritableApiClient which make available to the user the
 # AirtableBase
 # AirtableRecordList
 ## AirtableRecord
-## AirtableAttachment
+### AirtableAttachment
+#### Thumbnails
+##### Thumbnail
+### Fields
+#### Sort
+##### SortDirection
+
 # AirtableApiException
+## AirtableUnrecognizedException
+## AirtableBadRequestException
+## AirtableUnauthorizedException
+## AirtablePaymentRequiredException
+## AirtableForbiddenException
+## AirtableNotFoundException
+## AirtableRequestEntityTooLargeException
+## AirtableInvalidRequestException
+
 # AirtableApiResponse
+## AirtableListRecordsResponse
+## AirtableRetrieveRecordResponse
+## AirtableCreateUpdateReplaceRecordResponse
+## AirtableDeleteRecordResponse
+
 [Airtable]: http://www.airtable.com
