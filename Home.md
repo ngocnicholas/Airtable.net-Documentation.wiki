@@ -10,7 +10,7 @@ It provides the namespace AritableApiClient which make available to the users th
         1. [AirtableAttachment](#airtableattachment-class)
             1. [Thumbnails](#thumbnails-class)
                1. [Thumbnail](#thumbnail-class)
-        2. [Fields](Fields)
+        2. [Fields](#fields-class)
             1. [Sort](Sort)
                 1. [SortDirection](SortDirection)
 3. [AirtableApiException](AirtableApiException)
@@ -172,3 +172,30 @@ Default constructor
 | Url | Gets the URL string of the thumbnail. |
 | Width | Gets the width of the thumbnail. |
 | Height | Gets the height of the thumbnail. |
+
+---------------
+# Field Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public class Field
+
+The Field type exposes the following members.
+
+## Constructors
+Default constructor
+
+## Properties
+
+| Name | Description |
+| --- | --- |
+| FieldsCollection | Gets and sets a collection of <field-name, field-value> pairs | 
+
+## Methods
+
+| Name | Description |
+| --- | --- |
+| AddField | Add a <name, value> pair represent a field name and its value to the collection of fields. |
