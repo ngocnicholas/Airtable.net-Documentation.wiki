@@ -6,7 +6,7 @@ It provides the namespace AritableApiClient which make available to the users th
 
 1. [AirtableBase](#airtablebase-class)
 2. [AirtableRecordList](#airtablerecordlist-class)
-    1. [AirtableRecord](AirtableRecord)
+    1. [AirtableRecord](#AirtableRecord-Class)
         1. [AirtableAttachment](AirtableAttachment)
             1. [Thumbnails](Thumbnails)
                1. [Thumbnail](Thumbnail)
@@ -82,4 +82,34 @@ Default constructor
 | --- | --- |
 | Offset | Gets the offset of record, if non-null, for the next page of the record lists. |
 | Records | Gets the an array of Airtable records. |
+| GetAttachmentField(string) | Gets a list of AirtableAttachment(s) of the field with a specific field name. |
+
+---------------------------
+# AirtableRecord Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public class AirtableRecord 
+
+The AirtableRecord type exposes the following members.
+
+## Constructors
+Default constructor
+
+## Properties
+
+| Name | Description |
+| --- | --- |
+| Id| Gets the unique ID of the record.
+| CreatedTime| Gets the created time of the record. |
+| Fields | Gets a dictionary of <name, value> pairs representing all fields of this record. |
+
+## Methods
+
+| Name | Description |
+| ---- | --- |
+| GetField(string) | Gets a dictionary of <name, value> pair representing the fields of the record. |
 | GetAttachmentField(string) | Gets a list of AirtableAttachment(s) of the field with a specific field name. |
