@@ -6,7 +6,7 @@ It provides the namespace AritableApiClient which make available to the users th
 
 1. [AirtableBase](#airtablebase-class)
 2. [AirtableRecordList](#airtablerecordlist-class)
-    1. [AirtableRecord](#AirtableRecord-Class)
+    1. [AirtableRecord](#airtablerecord-class)
         1. [AirtableAttachment](AirtableAttachment)
             1. [Thumbnails](Thumbnails)
                1. [Thumbnail](Thumbnail)
