@@ -12,7 +12,7 @@ It provides the namespace AritableApiClient which make available to the users th
                1. [Thumbnail](#thumbnail-class)
         2. [Field](#field-class)
             1. [Sort](#sort-class)
-                1. [SortDirection](#sortDirection-enum)
+                1. [SortDirection](#sortdirection-enum)
 3. [AirtableApiException](AirtableApiException)
     1. [AirtableUnrecognizedException](AirtableUnrecognizedException)
     2. [AirtableBadRequestException](AirtableBadRequestException)
