@@ -5,7 +5,7 @@ AirtableApiClient.dll Dynamic Link Library if the C# interface of [Airtable] API
 It provides the namespace AritableApiClient which make available to the users the following classes.
 
 1. [AirtableBase](#airtablebase-class)
-2. [AirtableRecordList](AirtableRecordList)
+2. [AirtableRecordList](#airtablerecordlist)
     1. [AirtableRecord](AirtableRecord)
         1. [AirtableAttachment](AirtableAttachment)
             1. [Thumbnails](Thumbnails)
@@ -60,3 +60,26 @@ The AirtableBase type exposes the following members.
 | [ReplaceRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ReplaceRecord) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
 | [DeleteRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/DeleteRecord) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
 | [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
+
+------------------
+# AirtableRecordList Class
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public class AirtableRecordList
+
+The AirtableRecordList type exposes the following members.
+
+## Constructors
+Default constructor
+
+## Properties
+
+| Name | Description |
+| --- | --- |
+| Offset | Gets the offset of record, if non-null, for the next page of the record lists. |
+| Records | Gets the an array of Airtable records. |
+| GetAttachmentField(string) | Gets a list of AirtableAttachment(s) of the field with a specific field name. |
