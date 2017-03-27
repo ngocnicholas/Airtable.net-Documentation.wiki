@@ -8,7 +8,7 @@ It provides the namespace AritableApiClient which make available to the users th
 2. [AirtableRecordList](#airtablerecordlist-class)
     1. [AirtableRecord](#airtablerecord-class)
         1. [AirtableAttachment](#airtableattachment-class)
-            1. [Thumbnails](Thumbnails)
+            1. [Thumbnails](#thumbnails-class)
                1. [Thumbnail](Thumbnail)
         2. [Fields](Fields)
             1. [Sort](Sort)
@@ -135,3 +135,21 @@ Default constructor
 | Size | Gets and sets the file size in bytes |
 | Type | Gets and sets the file type, e.g. "image/jpeg" |
 | Thumbnails | Gets and sets the large and small thumbnails of the attachment |
+
+-----------------------------
+# Thumbnails Class
+
+## Syntax
+public class Thumbnails
+
+The Thumbnails type exposes the following members.
+
+## Constructors
+Default constructor
+
+## Properties
+
+| Name | Description |
+| --- | --- |
+| Small | Gets the small thumbnail of the attachment. |
+| Large | Gets the large thumbnail of the attachment. | 
