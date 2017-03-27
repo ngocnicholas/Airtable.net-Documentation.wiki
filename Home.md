@@ -237,8 +237,8 @@ The SortDirection type exposes 2 members.
 | Desc| Represents a sorting in Descending alphabet order of field values. |
 
 ------------------------------
-| Name | Description |
-| --- | --- |# AirtableApiException Class
+
+# AirtableApiException Class
 
 **Namespace:** AirtableApiClient
 
