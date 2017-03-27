@@ -10,7 +10,7 @@ It provides the namespace AritableApiClient which make available to the users th
         1. [AirtableAttachment](#airtableattachment-class)
             1. [Thumbnails](#thumbnails-class)
                1. [Thumbnail](#thumbnail-class)
-        2. [Fields](#fields-class)
+        2. [Field](#field-class)
             1. [Sort](Sort)
                 1. [SortDirection](SortDirection)
 3. [AirtableApiException](AirtableApiException)
