@@ -255,12 +255,13 @@ The AirtableApiException exposes the following members.
 
 | protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) : base($"{errorName} - {errorCode}: {errorMessage}") | initializes the members of the base class when a derived class is instantiated. |
 
-### Properties
+## Properties
 | Name | Description |
 | --- | --- |
 | ErrorCode | gets or sets the error code of the exception |
 | ErrorName | gets or sets the name of the error of the exception |
 | ErrorMessage | gets or sets the error message of the exception |
+
 --------------------------
 
 # AirtableUnrecognizedException Class
