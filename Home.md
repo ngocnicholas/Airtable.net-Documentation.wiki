@@ -22,11 +22,11 @@ It provides the namespace AritableApiClient which make available to the users th
     6. [AirtableNotFoundException](#airtablenotfoundexception-class)
     7. [AirtableRequestEntityTooLargeException](#airtablerequestentitytoolargeexception-class)
     8. [AirtableInvalidRequestException](#airtableinvalidrequestexception-class)
-4. [AirtableApiResponse](AirtableApiResponse)
-    1. [AirtableListRecordsResponse](AirtableListRecordsResponse)
-    2. [AirtableRetrieveRecordResponse](AirtableRetrieveRecordResponse)
-    3. [AirtableCreateUpdateReplaceRecordResponse](AirtableCreateUpdateReplaceRecordResponse)
-    4. [AirtableDeleteRecordResponse](AirtableDeleteRecordResponse)
+4. [AirtableApiResponse](#airtableapiresponse-class)
+    1. [AirtableListRecordsResponse](#airtablelistrecordsresponse-class)
+    2. [AirtableRetrieveRecordResponse](#airtableretrieverecordresponse-class)
+    3. [AirtableCreateUpdateReplaceRecordResponse](#airtablecreateUpdatereplacerecordresponse-class)
+    4. [AirtableDeleteRecordResponse](#airtabledeleterecordResponse-class)
 
 [Airtable]: http://www.airtable.com
 
