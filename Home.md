@@ -358,7 +358,7 @@ The AirtableForbiddenException exposes the following members.
 
 -------------------
 
-# AirtableNotFoundExceptionClass
+# AirtableNotFoundException Class
 
 **Namespace:** AirtableApiClient
 
@@ -396,7 +396,7 @@ The AirtableRequestEntityTooLargeException exposes the following members.
 
 ------------------
 
-# AirtableInvalidRequestExceptionClass
+# AirtableInvalidRequestException Class
 
 **Namespace:** AirtableApiClient
 
