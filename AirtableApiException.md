@@ -1,5 +1,7 @@
 # AirtableApiException Class
 
+Provides a astract base class for exceptions thrown by Airtable API client.
+
 **Namespace:** AirtableApiClient
 
 **Assembly:** AirtableApiClient.dll
@@ -45,6 +47,8 @@ The AirtableUnrecognizedException type exposes the following members.
 
 # AirtableBadRequestException Class
 
+Exception to be thrown when request encoding is invalid; the request can't be parsed as a valid JSON.
+
 **Namespace:** AirtableApiClient
 
 **Assembly:** AirtableApi.dll
@@ -58,7 +62,7 @@ The AirtableBadRequestException type exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| AirtableBadRequestException(): base(HttpStatusCode.BadRequest, "Bad Request", "The request encoding is invalid; the request can't be parsed as a valid JSON.") | initializes a new instance of AirtableBadRequestException|
+| AirtableBadRequestException() | initializes a new instance of AirtableBadRequestException. |
 
 -------------------
 # AirtableUnauthorizedException Class
