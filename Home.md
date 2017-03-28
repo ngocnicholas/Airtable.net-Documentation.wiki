@@ -414,7 +414,7 @@ The AirtableInvalidRequestException exposes the following members.
 | AirtableInvalidRequestException() : base((HttpStatusCode)422, "Invalid Request", "The request data is invalid. This includes most of the base-specific validations. You will receive a detailed error message and code pointing to the exact issue.") | Initializes an instance of AirtableInvalidRequestException. |
 
 -----------------------------------
-# AirtableApiResponse
+# AirtableApiResponse Class
 
 **Namespace:** AirtableApiClient
 
@@ -441,7 +441,7 @@ The AirtableApiResponseexposes the following members.
 
 --------------------------
 
-# AirtableListRecordsResponseClass
+# AirtableListRecordsResponse Class
 
 **Namespace:** AirtableApiClient
 
@@ -539,9 +539,6 @@ The AirtableDeleteRecordResponse type exposes the following members.
 | --- | --- |
 | Deleted | gets the status of the record |
 | Id | ID of the supposed deleted record |
-
--------------
-[[Xception-Link|AirtableApiException]]
 
 
 
