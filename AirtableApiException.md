@@ -28,6 +28,8 @@ The AirtableApiException exposes the following members.
 
 # AirtableUnrecognizedException Class
 
+Exception to be thrown when there is an Unrecognized Error and Airtable returned a HTTP status code.
+
 **Namespace:** AirtableApiClient
 
 **Assembly:** AirtableApiClient.dll
@@ -41,7 +43,7 @@ The AirtableUnrecognizedException type exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| AirtableUnrecognizedException(HttpStatusCode statusCode) : base(statusCode, "Unrecognized Error", $"Airtable returned HTTP status code {statusCode}" | Initializes an instance of AirtableUnrecognizedException |
+| AirtableUnrecognizedException(HttpStatusCode statusCode) | Initializes an instance of AirtableUnrecognizedException. |
 
 -------------------
 
