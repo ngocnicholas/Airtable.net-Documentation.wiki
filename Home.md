@@ -15,7 +15,7 @@ It provides the namespace AritableApiClient which make available to the users th
                 1. [SortDirection](#sortdirection-enum)
 3. [AirtableApiException](#airtableapiexception-class)
     1. [AirtableUnrecognizedException](#airtableunrecognizedexception-class)
-    2. [AirtableBadRequestException](#airtablebadRequestexception-class)
+    2. [AirtableBadRequestException](#airtablebadrequestexception-class)
     3. [AirtableUnauthorizedException](#airtableunauthorizedexception-class)
     4. [AirtablePaymentRequiredException](#airtablepaymentrequiredexception-class)
     5. [AirtableForbiddenException](#airtableforbiddenexception-class)
