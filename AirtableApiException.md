@@ -1,6 +1,6 @@
 # AirtableApiException Class
 
-Provides a astract base class for exceptions thrown by Airtable API client.
+Provides a abstract base class for errors returned by the Airtable API client.
 
 **Namespace:** AirtableApiClient
 
@@ -16,7 +16,7 @@ The AirtableApiException exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) : base($"{errorName} - {errorCode}: {errorMessage}") | initializes the members of the base class when a derived class is instantiated. |
+| protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) | initializes the members of the base class when a derived class is instantiated. |
 
 ## Properties
 | Name | Description |
@@ -28,7 +28,7 @@ The AirtableApiException exposes the following members.
 
 # AirtableUnrecognizedException Class
 
-Exception to be thrown when there is the request was unrecognized and Airtable returned a HTTP status code.
+This error has a HTTP status code returned by Airtable then the request was unrecognized.
 
 **Namespace:** AirtableApiClient
 
@@ -49,7 +49,7 @@ The AirtableUnrecognizedException type exposes the following members.
 
 # AirtableBadRequestException Class
 
-Exception to be thrown when request encoding was invalid thus can't be parsed as a valid JSON.
+Error returned when the request encoding was invalid thus can't be parsed as a valid JSON.
 
 **Namespace:** AirtableApiClient
 
@@ -69,7 +69,7 @@ The AirtableBadRequestException type exposes the following members.
 -------------------
 # AirtableUnauthorizedException Class
 
-Exception to be thrown when the request is accessing a protected resource.
+Error returned when the request was accessing a protected resource.
  
 **Namespace:** AirtableApiClient
 
@@ -90,7 +90,7 @@ The AirtableUnauthorizedExceptiontype exposes the following members.
 
 # AirtablePaymentRequiredException Class
 
-Exception thrown when the account associated with the API key making requests hits a quota that can be increased by upgrading the [Airtable] account plan.
+Error returned when the account associated with the API key making requests hits a quota that can be increased by upgrading the [Airtable] account plan.
 
 **Namespace:** AirtableApiClient
 
@@ -111,7 +111,7 @@ The AirtablePaymentRequiredException exposes the following members.
 
 # AirtableForbiddenException Class
 
-Exception to be thrown when the request was accessing a protected resource with API credentials that don't have access to that resource.
+Error returned when the request was accessing a protected resource with API credentials that don't have access to that resource.
 
 **Namespace:** AirtableApiClient
 
@@ -132,7 +132,7 @@ The AirtableForbiddenException exposes the following members.
 
 # AirtableNotFoundException Class
 
-Exception to be thrown when the route or resource is not found. This error is returned when the request hits an undefined route, or if the resource doesn't exist (e.g. has been deleted).").
+Error returned when when the request hits an undefined route, or if the resource doesn't exist (e.g. has been deleted).
 
 **Namespace:** AirtableApiClient
 
@@ -153,7 +153,7 @@ The AirtableNotFoundException exposes the following members.
 
 # AirtableRequestEntityTooLargeException Class
 
-Exception to be thrown when the request exceeded the maximum allowed payload size. You shouldn't encounter this under normal use.
+Error returned when the request exceeded the maximum allowed payload size. You shouldn't encounter this under normal use.
  
 **Namespace:** AirtableApiClient
 
@@ -174,7 +174,7 @@ The AirtableRequestEntityTooLargeException exposes the following members.
 
 # AirtableInvalidRequestException Class
 
-Exception to be thrown when the request data is invalid. This includes most of the base-specific validations. You will receive a detailed error message and code pointing to the exact issue.
+Error returned when the request data is invalid. This includes most of the base-specific validations. You will receive a detailed error message and code pointing to the exact issue.
 
 **Namespace:** AirtableApiClient
 
