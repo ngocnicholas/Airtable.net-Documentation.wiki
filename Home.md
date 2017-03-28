@@ -25,8 +25,8 @@ It provides the namespace AritableApiClient which make available to the users th
 4. [AirtableApiResponse](#airtableapiresponse-class)
     1. [AirtableListRecordsResponse](#airtablelistrecordsresponse-class)
     2. [AirtableRetrieveRecordResponse](#airtableretrieverecordresponse-class)
-    3. [AirtableCreateUpdateReplaceRecordResponse](#airtablecreateUpdatereplacerecordresponse-class)
-    4. [AirtableDeleteRecordResponse](#airtabledeleterecordResponse-class)
+    3. [AirtableCreateUpdateReplaceRecordResponse](#airtablecreateupdatereplacerecordresponse-class)
+    4. [AirtableDeleteRecordResponse](#airtabledeleterecordresponse-class)
 
 [Airtable]: http://www.airtable.com
 
