@@ -69,6 +69,8 @@ The AirtableBadRequestException type exposes the following members.
 -------------------
 # AirtableUnauthorizedException Class
 
+Exception to be thrown when the request is accessing a protected resource.
+ 
 **Namespace:** AirtableApiClient
 
 **Assembly:** AirtableApi.dll
@@ -82,7 +84,7 @@ The AirtableUnauthorizedExceptiontype exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| AirtableUnauthorizedException(): base(HttpStatusCode.Unauthorized, "Unauthorized", "Accessing a protected resource without authorization or with invalid credentials.") | initializes a new instance of AirtableUnauthorizedException |
+| AirtableUnauthorizedException() | initializes a new instance of AirtableUnauthorizedException. |
 
 ---------------
 
