@@ -1,4 +1,4 @@
-# AirtableApiResponse
+# AirtableApiResponse Class
 
 **Namespace:** AirtableApiClient
 
@@ -25,7 +25,7 @@ The AirtableApiResponseexposes the following members.
 
 --------------------------
 
-# AirtableListRecordsResponseClass
+# AirtableListRecordsResponse Class
 
 **Namespace:** AirtableApiClient
 
