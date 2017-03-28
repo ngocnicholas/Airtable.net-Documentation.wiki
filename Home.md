@@ -238,7 +238,24 @@ The SortDirection type exposes 2 members.
 
 ------------------------------
 
+# AirtableApiException Class
 
+Provides a abstract base class for errors returned by the Airtable API client.
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+public abstract class AirtableApiException : Exception
+
+The AirtableApiException exposes the following members.
+
+## Constructor
+'protected' because AirtableApiException is an abstract class
+
+| Name | Description |
+| --- | --- |
 | protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) | initializes the members of the base class when a derived class is instantiated. |
 
 ## Properties
@@ -247,6 +264,7 @@ The SortDirection type exposes 2 members.
 | ErrorCode | gets or sets the error code of the exception |
 | ErrorName | gets or sets the name of the error of the exception |
 | ErrorMessage | gets or sets the error message of the exception |
+
 --------------------------
 
 # AirtableUnrecognizedException Class
