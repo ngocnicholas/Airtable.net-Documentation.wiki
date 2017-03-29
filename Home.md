@@ -54,7 +54,7 @@ The AirtableBase type exposes the following members.
 | Name | Description |
 | --- | --- |
 | [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](#airtablebase.listrecords-method) | Get a list pf records in a specific table as an asynchronous operation. |
-| [RetrieveRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/RetrieveRecord) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
+| [RetrieveRecord(string, string)](#airtablebase.retrieverecord-method) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
 | [CreateRecord(string, Fields, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/CreateRecord) | Create a record in a specific table using information provided by caller as an asynchronous operation.|
 | [UpdateRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/UpdateRecord) | Update a record with a specific ID in a specific table as an asynchronous operation. |
 | [ReplaceRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ReplaceRecord) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
@@ -195,7 +195,8 @@ using AirtableApiClient;
 ```
 ------------------------------------
 
-# AirtableBase.RetrieveRecord Method(string, string)
+# AirtableBase.RetrieveRecord Method
+RetrieveRecord(string, string)
 
 Retrieve a record with a specific ID from a specific table as an asynchronous operation.
 
