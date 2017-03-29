@@ -53,8 +53,8 @@ The AirtableBase type exposes the following members.
 ## Methods
 | Name | Description |
 | --- | --- |
-| [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](#airtablebase-listrecords-method) | Get a list pf records in a specific table as an asynchronous operation. |
-| [RetrieveRecord(string, string)](#airtablebase-retrieverecord-method) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
+| [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](#listrecords-method) | Get a list pf records in a specific table as an asynchronous operation. |
+| [RetrieveRecord(string, string)](#retrieverecord-method) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
 | [CreateRecord(string, Fields, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/CreateRecord) | Create a record in a specific table using information provided by caller as an asynchronous operation.|
 | [UpdateRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/UpdateRecord) | Update a record with a specific ID in a specific table as an asynchronous operation. |
 | [ReplaceRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ReplaceRecord) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
@@ -62,8 +62,8 @@ The AirtableBase type exposes the following members.
 | [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
 
 ------------------
-# AirtableBase.ListRecords Method
-ListRecords(string, string, IEnumerable<string>, string, int?, int?, IEnumerable<Sort>, string)
+# ListRecords Method
+Airtable.ListRecords(string, string, IEnumerable<string>, string, int?, int?, IEnumerable<Sort>, string)
 
 Get a list of records in a specific table. Start the listing at a specific offset. Specify what fields should be included in the record together with a specific filter formula, the number of records per page. Specify how the record list should be sorted and from which view of the table. This method is an asynchronous operation.
 
@@ -195,8 +195,8 @@ using AirtableApiClient;
 ```
 ------------------------------------
 
-# AirtableBase.RetrieveRecord Method
-RetrieveRecord(string, string)
+# RetrieveRecord Method
+Airtable.RetrieveRecord(string, string)
 
 Retrieve a record with a specific ID from a specific table as an asynchronous operation.
 
