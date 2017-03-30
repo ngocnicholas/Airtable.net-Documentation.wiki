@@ -59,7 +59,7 @@ The AirtableBase type exposes the following members.
 | [UpdateRecord(string, Fields, string, bool)](#updaterecord-method) | Update a record with a specific ID in a specific table as an asynchronous operation. |
 | [ReplaceRecord(string, Fields, string, bool)](#replacerecord-method) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
 | [DeleteRecord(string, string)](#deleterecord-method) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
-| [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
+| [Dispose()](#dispose-method) | Releases the unmanaged resources and disposes of the managed resources used by the class|
 
 ------------------
 # ListRecords Method
@@ -588,6 +588,25 @@ using AirtableApiClient;
         }
 
 ```
+------------------
+
+# Dispose Method
+AirtableBase.Dispose()
+
+Releases the unmanaged resources and disposes of the managed resources used by the class.
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+```
+        public void Dispose()
+
+```
+### Implements
+IDisposable.Dispose()
+
 ------------------
 
 # AirtableRecordList Class
