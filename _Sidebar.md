@@ -1,9 +1,6 @@
-AirtableApiClient.dll Dynamic Link Library is the C# interface of the [Airtable] API client.
-
-It provides the namespace AritableApiClient which make available to the users many classes to make use of the Airtable API Client.
-
-1. [AirtableBase](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableBase)
-2. [AirtableRecordList](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableRecordList)
+1. [Home](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Home)
+2. [AirtableBase](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableBase)
+3. [AirtableRecordList](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableRecordList)
     1. [AirtableRecord](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableRecord)
         1. [AirtableAttachment](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableAttachment)
             1. [Thumbnails](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Thumbnails)
@@ -11,7 +8,7 @@ It provides the namespace AritableApiClient which make available to the users ma
         2. [Field](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Field)
             1. [Sort](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Sort)
                 1. [SortDirection](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/SortDirection)
-3. [AirtableApiException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableApiException)
+4. [AirtableApiException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableApiException)
     1. [AirtableUnrecognizedException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableUnrecognizedException)
     2. [AirtableBadRequestException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableBadRequestException)
     3. [AirtableUnauthorizedException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableUnauthorizedException)
@@ -20,7 +17,7 @@ It provides the namespace AritableApiClient which make available to the users ma
     6. [AirtableNotFoundException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableNotFoundException)
     7. [AirtableRequestEntityTooLargeException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableRequestEntityTooLargeException)
     8. [AirtableInvalidRequestException](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableInvalidRequestException)
-4. [AirtableApiResponse](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableApiResponse)
+5. [AirtableApiResponse](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableApiResponse)
     1. [AirtableListRecordsResponse](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableListRecordsResponse)
     2. [AirtableRetrieveRecordResponse](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableRetrieveRecordResponse)
     3. [AirtableCreateUpdateReplaceRecordResponse](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/AirtableCreateUpdateReplaceRecordResponse)
