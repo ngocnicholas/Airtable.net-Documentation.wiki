@@ -20,13 +20,13 @@ The AirtableBase type exposes the following members.
 ## Methods
 | Name | Description |
 | --- | --- |
-| [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ListRecords) | Get a list pf records in a specific table as an asynchronous operation. |
-| [RetrieveRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/RetrieveRecord) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
-| [CreateRecord(string, Fields, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/CreateRecord) | Create a record in a specific table using information provided by caller as an asynchronous operation.|
-| [UpdateRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/UpdateRecord) | Update a record with a specific ID in a specific table as an asynchronous operation. |
-| [ReplaceRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ReplaceRecord) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
-| [DeleteRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/DeleteRecord) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
-| [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
+| [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](#listrecords-method) | Get a list pf records in a specific table as an asynchronous operation. |
+| [RetrieveRecord(string, string)](#retrieverecord-method) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
+| [CreateRecord(string, Fields, bool)](#createrecord-method) | Create a record in a specific table using information provided by caller as an asynchronous operation.|
+| [UpdateRecord(string, Fields, string, bool)](#updaterecord-method) | Update a record with a specific ID in a specific table as an asynchronous operation. |
+| [ReplaceRecord(string, Fields, string, bool)](#replacerecord-method) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
+| [DeleteRecord(string, string)](#deleterecord-method) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
+| [Dispose()](#dispose-method) | Releases the unmanaged resources and disposes of the managed resources used by the class|
 
 [Airtable]: http://www.airtable.com
 
