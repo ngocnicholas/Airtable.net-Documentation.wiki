@@ -15,3 +15,9 @@ The AirtableListRecordsResponse type exposes the following members.
 | --- | --- |
 | AirtableListRecordsResponse (AirtableApiException) | Initializes an instance of AirtableListRecordsResponse |
 | AirtableListRecordsResponse (AirtableRecordList) | Initializes an instance of AirtableListRecordsResponse |
+
+## Properties
+| Name | Description |
+| --- | --- |
+| Records | gets the record list |
+| Offset| gets the offset for the next page of the record list |
