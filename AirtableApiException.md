@@ -16,7 +16,7 @@ The AirtableApiException exposes the following members.
 
 | Name | Description |
 | --- | --- |
-| protected AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) | initializes the members of the base class when a derived class is instantiated. |
+| AirtableApiException(HttpStatusCode errorCode, string errorName, string errorMessage) | initializes the members of the base class when a derived class is instantiated. |
 
 ## Properties
 | Name | Description |
