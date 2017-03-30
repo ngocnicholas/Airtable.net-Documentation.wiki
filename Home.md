@@ -527,7 +527,7 @@ using AirtableApiClient;
 --------------
 
 # DeleteRecord Method
-AirtableBase.DeleteRecord(string, Fields, string, bool)
+AirtableBase.DeleteRecord(string, string)
 
 Delete a record with a specific ID in a specific table as an asynchronous operation.
 
