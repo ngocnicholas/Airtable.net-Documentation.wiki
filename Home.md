@@ -56,7 +56,7 @@ The AirtableBase type exposes the following members.
 | [ListRecords(string, string, IEnumerable<string>, string int?, int?, IEnumerable<Sort>, string) ](#listrecords-method) | Get a list pf records in a specific table as an asynchronous operation. |
 | [RetrieveRecord(string, string)](#retrieverecord-method) | Retrieve a record with a specific id from a specific table as an asynchronous operation. |
 | [CreateRecord(string, Fields, bool)](#createrecord-method) | Create a record in a specific table using information provided by caller as an asynchronous operation.|
-| [UpdateRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/UpdateRecord) | Update a record with a specific ID in a specific table as an asynchronous operation. |
+| [UpdateRecord(string, Fields, string, bool)](#updaterecord-method) | Update a record with a specific ID in a specific table as an asynchronous operation. |
 | [ReplaceRecord(string, Fields, string, bool)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/ReplaceRecord) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
 | [DeleteRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/DeleteRecord) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
 | [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
@@ -352,7 +352,91 @@ using AirtableApiClient;
         }
 
 ```
+---------------------
+
+# UpdateRecord Method
+AirtableBase.UpdateRecord(string, Fields, string, bool)
+
+Update a record in a specific table using provided information as an asynchronous operation.
+
+**Namespace:** AirtableApiClient
+
+**Assembly:** AirtableApiClient.dll
+
+## Syntax
+```
+        public async Task<AirtableCreateUpdateReplaceRecordResponse> UpdateRecord(
+            string tableName,
+            Fields fields,
+            string id,
+            bool typeCast = true)
+
+```
+
+## Parameters
+### tableName
+    Type: string   
+    Name of the table where the record will be updated
+
+### fields
+    Type: Fields
+
+### id
+    ID of the record to be updated.
+    
+### typeCast
+    Type: bool
+    Enable/Disable automatic data conversion. Default to 'true'.
+
+### Return Value
+The task object representing the asynchronous operation.
+
+## Remarks
+This operation will not block. The returned task object will complete once the entire response including content is read.
+
+## Example
+```
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using AirtableApiClient;
+
+        readonly string baseId = YOUR_BASE_ID;
+        readonly string appKey = YOUR_APP_KEY;  
+
+        using (AirtableBase airtableBase = new AirtableBase(appKey, baseId))
+        {
+            var fields = new Fields();
+            fields.AddField("Name", "Pablo Picasso Updated");
+            fields.AddField("On Display?", true);
+
+            Task<AirtableCreateUpdateReplaceRecordResponse> task = airtableBase.UpdateRecord(tableName, fields, ID_OF_RECORD_TO_UPDATE);
+            var response = await task;
+
+            if (!response.Success)
+            {
+                string errorMessage = null;
+                if (response.AirtableApiError is AirtableApiException)
+                {
+                    errorMessage = response.AirtableApiError.ErrorMessage;
+                }
+                else
+                {
+                    errorMessage = "Unknown error";
+                }
+                // Report errorMessage
+            }
+            else
+            {
+                var record = response.Record;
+                // Do something with your updated record.
+            }
+        }
+
+```
 ------------------
+
 # AirtableRecordList Class
 
 **Namespace:** AirtableApiClient
