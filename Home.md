@@ -2,7 +2,10 @@ Welcome to the AirtableApiClient wiki!
 
 AirtableApiClient.dll Dynamic Link Library if the C# interface of [Airtable] API client.
 
-It provides the namespace AritableApiClient which make available to the users the following classes.
+It provides the namespace AritableApiClient which make available many classes to the users.
+
+The most important class is the AirtableBase class. It has the following methods:
+ListRecords, RetrieveRecord, CreateRecord, UpdateRecord, ReplaceRecord, DeleteRecord, and Dispose.
 
 1. [AirtableBase](#airtablebase-class)
 2. [AirtableRecordList](#airtablerecordlist-class)
