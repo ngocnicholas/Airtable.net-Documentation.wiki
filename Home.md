@@ -58,7 +58,7 @@ The AirtableBase type exposes the following members.
 | [CreateRecord(string, Fields, bool)](#createrecord-method) | Create a record in a specific table using information provided by caller as an asynchronous operation.|
 | [UpdateRecord(string, Fields, string, bool)](#updaterecord-method) | Update a record with a specific ID in a specific table as an asynchronous operation. |
 | [ReplaceRecord(string, Fields, string, bool)](#replacerecord-method) | Replace a record with a specific ID in a specific table as an asynchronous operation. |
-| [DeleteRecord(string, string)](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/DeleteRecord) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
+| [DeleteRecord(string, string)](#deleterecord-method) | Delete a record with a specific ID in a specific table as an asynchronous operation. |
 | [Dispose()](https://github.com/ngocnicholas/AirtableAPIClientWiki/wiki/Dispose) | Releases the unmanaged resources and disposes of the managed resources used by the class|
 
 ------------------
@@ -526,7 +526,8 @@ using AirtableApiClient;
 ```
 --------------
 
-# AirtableBase.DeleteRecord Method(string, Fields, string, bool)
+# DeleteRecord Method
+AirtableBase.DeleteRecord(string, Fields, string, bool)
 
 Delete a record with a specific ID in a specific table as an asynchronous operation.
 
