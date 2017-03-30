@@ -14,3 +14,5 @@ The AirtableForbiddenException exposes the following members.
 
 | Name | Description |
 | --- | --- |
+| AirtableForbiddenException() | Initialized an instance of AirtableForbiddenException. |
+
