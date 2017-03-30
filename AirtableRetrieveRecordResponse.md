@@ -15,3 +15,8 @@ The AirtableRetrieveRecordResponse type exposes the following members.
 | --- | --- |
 | AirtableRetrieveRecordResponse (AirtableApiException) | Initializes an instance of AirtableRetrieveRecordResponse |
 | AirtableRetrieveRecordResponse (AirtableRecord) | Initializes an instance of AirtableRetrieveRecordResponse |
+
+## Properties
+| Name | Description |
+| --- | --- |
+| Record | gets the record retrieved |
